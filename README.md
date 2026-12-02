@@ -1,5 +1,7 @@
 # Pune Urban Heat Island & Air Quality Dashboard
 
+LINK : https://app.powerbi.com/links/e51PrfcK7V?ctid=80422497-e632-410a-964a-2cee17aa1964&pbi_source=linkShare
+
 An interactive Power BI analytics dashboard (`IoT_Designed`) monitoring Urban Heat Island (UHI) intensity and Air Quality Index (AQI) across key localities in Pune, India. The analysis covers a 60-day period from **September 23 to November 21, 2026**, comparing urban zones against a green reference baseline.
 
 ---
